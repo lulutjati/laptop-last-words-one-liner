@@ -10,8 +10,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// The last words, revised once for timing: the charger reveal lands last.
 const LINE =
-  '1% left, quickly: Chrome ate my RAM, your file was never saved, ' +
+  '1% left, listen: Chrome ate my RAM, your file was never saved, ' +
   'and the charger was in your bag. All along.';
 
 if (LINE.length < 1 || LINE.length > 120 || LINE.includes('\n')) {
