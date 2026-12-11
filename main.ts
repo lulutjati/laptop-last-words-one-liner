@@ -13,7 +13,7 @@ import { join } from 'node:path';
 // The last words, revised once for timing: the charger reveal lands last.
 const LINE =
   '1% left, listen: Chrome ate my RAM, your file was never saved, ' +
-  'and the charger was in your bag. All along.';
+  'and the charger was in your bag. The whole time.';
 
 if (LINE.length < 1 || LINE.length > 120 || LINE.includes('\n')) {
   throw new Error(`line must be 1-120 chars, one line; got ${LINE.length}`);
